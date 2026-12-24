@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Английский с нуля</string>
+    <string name="lesson_theme">Тема: %1$s</string>
+</resources>
